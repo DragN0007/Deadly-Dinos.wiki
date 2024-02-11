@@ -47,12 +47,12 @@ Shantungosaurus
 
 Stegosaurus
 
-Archaeopteryx (Tamable)
+Archaeopteryx ([Tamable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-Dinos-%E2%80%90-Information))
 
-Mahakala (Tamable)
+Mahakala ([Tamable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-Dinos-%E2%80%90-Information))
 
 
 # Passive (Will Not Attack)
 Gallimimus
 
-Avaceratops (Tamable)
+Avaceratops ([Tamable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-Dinos-%E2%80%90-Information))
