@@ -47,12 +47,12 @@ Shantungosaurus
 
 Stegosaurus
 
-Archaeopteryx (Tambeable)
+Archaeopteryx (Tamable)
 
-Mahakala (Tameable)
+Mahakala (Tamable)
 
 
 # Passive (Will Not Attack)
 Gallimimus
 
-Avaceratops (Tameable)
+Avaceratops (Tamable)
