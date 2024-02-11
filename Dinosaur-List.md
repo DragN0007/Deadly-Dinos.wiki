@@ -47,12 +47,12 @@ Shantungosaurus
 
 Stegosaurus
 
-
-# Passive to Player (Will not Attack Players)
-Gallimimus
-
-Avaceratops (Tameable)
-
 Archaeopteryx (Tambeable)
 
 Mahakala (Tameable)
+
+
+# Passive (Will Not Attack)
+Gallimimus
+
+Avaceratops (Tameable)
