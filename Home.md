@@ -3,3 +3,6 @@
 Here you’ll find some general information on DDD, such as gameplay tips and lists.
 
 While we won’t have every recipe listed here, we suggest using JEI (Just Enough Items) in-game to find crafting recipes. There’s a ton of them!
+
+
+![IMG_7499](https://github.com/DragN0007/Deadly-Dinos/assets/115123493/20d6a2e0-89ac-4b1e-9b5f-727b0310d9df)
