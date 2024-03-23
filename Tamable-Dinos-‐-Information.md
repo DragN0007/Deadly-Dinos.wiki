@@ -7,4 +7,4 @@ You can tame Archaeopteryx and Mahakala with raw meats, and you can tame Avacera
 You can breed all tamable dinos with the same foods.
 
 Rebuild-1.3:
-Added Andalgalornis. Andalgornis is hostile towards the player, but can be tamed with meat or eggs. Strong armor is recommended.
+Added Andalgalornis. Andalgalornis is hostile towards the player, but can be tamed with meat or eggs. Strong armor is recommended.
