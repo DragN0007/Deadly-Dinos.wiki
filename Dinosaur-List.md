@@ -3,7 +3,7 @@ Acrocanthosaurus
 
 Albertosaurus 
 
-Andalgornis ([Tamable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-Dinos-%E2%80%90-Information))
+Andalgalornis ([Tamable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-Dinos-%E2%80%90-Information))
 
 Austroraptor 
 
