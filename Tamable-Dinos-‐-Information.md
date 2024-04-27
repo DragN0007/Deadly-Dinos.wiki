@@ -14,7 +14,11 @@ Added Andalgalornis. Andalgalornis is hostile towards the player, but can be tam
 Made Ceratosaurus tamable & ridable. Ceratosaurus is hostile towards the player, but can be tamed with meat. 
 
 
+
 **Ridable Dino Controls:**
+
 Shift + Right-Click - Sit
+
 Right-Click - Ride (if saddle is equipped)
+
 Shift Left-Click - Remove saddle
