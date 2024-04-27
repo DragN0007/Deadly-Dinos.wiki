@@ -21,4 +21,4 @@ Shift + Right-Click - Sit
 
 Right-Click - Ride (if saddle is equipped)
 
-Shift Left-Click - Remove saddle
+Shift + Left-Click - Remove saddle
