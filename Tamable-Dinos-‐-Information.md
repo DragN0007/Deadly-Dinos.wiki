@@ -15,7 +15,6 @@ Made Ceratosaurus tamable & ridable. Ceratosaurus is hostile towards the player,
 
 
 **Ridable Dino Controls:**
-
 Shift + Right-Click - Sit
 Right-Click - Ride (if saddle is equipped)
 Shift Left-Click - Remove saddle
