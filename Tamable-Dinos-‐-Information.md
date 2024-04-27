@@ -8,11 +8,9 @@ You can breed some tamable dinos with the same foods.
 
 
 **Rebuild-1.3:**
-
 Added Andalgalornis. Andalgalornis is hostile towards the player, but can be tamed with meat or eggs. Strong armor is recommended.
 
 **Rebuild-1.5:**
-
 Made Ceratosaurus tamable & ridable. Ceratosaurus is hostile towards the player, but can be tamed with meat. 
 
 
