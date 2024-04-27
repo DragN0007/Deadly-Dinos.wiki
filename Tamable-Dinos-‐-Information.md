@@ -4,16 +4,20 @@ Archaeopteryx, Mahakala, and Avaceratops are all tamable dinosaurs and are mostl
 
 You can tame Archaeopteryx and Mahakala with raw meats, and you can tame Avaceratops with beetroots, wheat, carrots, or potatoes.
 
-You can breed all tamable dinos with the same foods.
+You can breed some tamable dinos with the same foods.
+
 
 **Rebuild-1.3:**
+
 Added Andalgalornis. Andalgalornis is hostile towards the player, but can be tamed with meat or eggs. Strong armor is recommended.
 
 **Rebuild-1.5:**
+
 Made Ceratosaurus tamable & ridable. Ceratosaurus is hostile towards the player, but can be tamed with meat. 
 
 
 **Ridable Dino Controls:**
+
 Shift + Right-Click - Sit
 Right-Click - Ride (if saddle is equipped)
 Shift Left-Click - Remove saddle
