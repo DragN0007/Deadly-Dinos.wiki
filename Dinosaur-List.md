@@ -7,9 +7,11 @@ Andalgalornis ([Tamable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-
 
 Austroraptor 
 
+Carcharodontosaurus
+
 Carnotaurus 
 
-Ceratosaurus 
+Ceratosaurus ([Tamable & Rideable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-Dinos-%E2%80%90-Information))
 
 Compsognathus 
 
