@@ -13,6 +13,10 @@ Added Andalgalornis. Andalgalornis is hostile towards the player, but can be tam
 **Rebuild-1.5:**
 Made Ceratosaurus tamable & rideable. Ceratosaurus is hostile towards the player, but can be tamed with meat. 
 
+**Rebuild-1.6**
+Added Gryposaurus, which is chest-able and rideable. Gryposaurus is neutral towards the player, and can be tamed with vegetables. 
+
+Made Avaceratops rideable. 
 
 
 # **Default Rideable Dino Controls:**
