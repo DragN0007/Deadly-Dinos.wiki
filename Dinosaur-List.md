@@ -43,6 +43,8 @@ Ankylosaurus
 
 Deinocherius
 
+Gryposaurus ([Tamable & Rideable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-Dinos-%E2%80%90-Information))
+
 Parasaurolophus
 
 Sauroposeidon
@@ -59,4 +61,4 @@ Mahakala ([Tamable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-Dinos
 # Passive (Will Not Attack)
 Gallimimus
 
-Avaceratops ([Tamable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-Dinos-%E2%80%90-Information))
+Avaceratops ([Tamable & Rideable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-Dinos-%E2%80%90-Information))
