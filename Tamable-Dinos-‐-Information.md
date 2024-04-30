@@ -30,7 +30,7 @@ Right-Click - Ride (if saddle is equipped)
 Shift + Left-Click - Remove saddle
 
 
-# **Gryposaurus & Amargasaurus Controls**
+# **Rideable & Chest-able Controls**
 
 Shift + Right-Click - Open inventory (if chest is equipped)
 
