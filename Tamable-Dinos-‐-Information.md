@@ -19,7 +19,7 @@ Added Gryposaurus, which is chest-able and rideable. Gryposaurus is neutral towa
 Made Avaceratops rideable. 
 
 
-# **Default Rideable Dino Controls:**
+# **Default Rideable Dino Controls**
 
 Shift + Right-Click - Sit
 
