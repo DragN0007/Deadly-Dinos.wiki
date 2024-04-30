@@ -37,7 +37,7 @@ Deinocherius
 
 
 # Neutral (Attacks When Provoked)
-Amargasaurus
+Amargasaurus ([Tamable & Rideable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-Dinos-%E2%80%90-Information))
 
 Ankylosaurus
 
