@@ -23,6 +23,8 @@ Made Amargasaurus chest-able and rideable.
 
 # **Default Rideable Dino Controls**
 
+(Cerato, Ava)
+
 Shift + Right-Click - Sit
 
 Right-Click - Ride (if saddle is equipped)
@@ -31,6 +33,8 @@ Shift + Left-Click - Remove saddle
 
 
 # **Rideable & Chest-able Controls**
+
+(Grypo, Amarga)
 
 Shift + Right-Click - Open inventory (if chest is equipped)
 
