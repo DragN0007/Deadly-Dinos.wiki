@@ -20,10 +20,15 @@ Made Avaceratops rideable.
 
 Made Amargasaurus chest-able and rideable.
 
+**Update-1.7**
+Added Ampelosaurus, which is chest-able and rideable. Ampelosaurus is neutral towards the player, and can be tamed with vegetables. 
+
+Added Allosaurus, which is tamable & rideable. Allosaurus is hostile towards the player, but can be tamed with meat. 
+
 
 # **Default Rideable Dino Controls**
 
-(Cerato, Ava)
+(Cerato, Ava, Allo)
 
 Shift + Right-Click - Sit
 
@@ -34,7 +39,7 @@ Shift + Left-Click - Remove saddle
 
 # **Rideable & Chest-able Controls**
 
-(Grypo, Amarga)
+(Grypo, Amarga, Ampelo)
 
 Shift + Right-Click - Open inventory (if chest is equipped)
 
