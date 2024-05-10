@@ -3,6 +3,8 @@ Acrocanthosaurus
 
 Albertosaurus 
 
+Allosaurus ([Tamable & Rideable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-Dinos-%E2%80%90-Information))
+
 Andalgalornis ([Tamable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-Dinos-%E2%80%90-Information))
 
 Austroraptor 
@@ -16,6 +18,8 @@ Ceratosaurus ([Tamable & Rideable](https://github.com/DragN0007/Deadly-Dinos/wik
 Compsognathus 
 
 Deinonychus 
+
+Dilophosaurus
 
 Giganotosaurus 
 
@@ -38,6 +42,8 @@ Deinocherius
 
 # Neutral (Attacks When Provoked)
 Amargasaurus ([Tamable & Rideable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-Dinos-%E2%80%90-Information))
+
+Ampelosaurus ([Tamable & Rideable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-Dinos-%E2%80%90-Information))
 
 Ankylosaurus
 
