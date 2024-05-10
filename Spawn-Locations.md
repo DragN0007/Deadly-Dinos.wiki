@@ -22,6 +22,8 @@
 
 **Deinon** - Jungle, Savanna, Forests
 
+**Dilo** - Jungle, Savanna, Forest
+
 **Giga** - Badlands, Taiga, Windswept Hills
 
 **Mahakala** - Taiga, Beach, Forests
