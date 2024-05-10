@@ -1,68 +1,68 @@
 # Dinos
 
-Acro - Jungle, Savanna, Plains
+**Acro** - Jungle, Savanna, Plains
 
-Alberto - Badlands, Savanna, Windswept Hills
+**Alberto** - Badlands, Savanna, Windswept Hills
 
-Allo - Jungle, Savanna, Plains, Desert, Birch & Dark Forest
+**Allo** - Jungle, Savanna, Plains, Desert, Birch & Dark Forest
 
-Andal - Badlands, Desert, Savanna
+**Andal** - Badlands, Desert, Savanna
 
-Archae - Taiga, Forests, Jungle
+**Archae** - Taiga, Forests, Jungle
 
-Austro - Taiga, Windswept Hills, Forests
+**Austro** - Taiga, Windswept Hills, Forests
 
-Carchar - Badlands, Windswept Hills, Desert
+**Carchar** - Badlands, Windswept Hills, Desert
 
-Carno - Badlands, Plains, Desert, Savanna
+**Carno** - Badlands, Plains, Desert, Savanna
 
-Cerato - Badlands, Plains, Swamp, Savanna, Jungle
+**Cerato** - Badlands, Plains, Swamp, Savanna, Jungle
 
-Compy - Badlands, Plains, Taiga, Windswept Hills, Beach, Forests, Desert, Savanna, Jungle
+**Compy** - Badlands, Plains, Taiga, Windswept Hills, Beach, Forests, Desert, Savanna, Jungle
 
-Deinon - Jungle, Savanna, Forests
+**Deinon** - Jungle, Savanna, Forests
 
-Giga - Badlands, Taiga, Windswept Hills
+**Giga** - Badlands, Taiga, Windswept Hills
 
-Mahakala - Taiga, Beach, Forests
+**Mahakala** - Taiga, Beach, Forests
 
-Majunga - Desert, Badlands, Jungle, Savanna
+**Majunga** - Desert, Badlands, Jungle, Savanna
 
-Rex - Swamp, Taiga
+**Rex** - Swamp, Taiga
 
-Spino - Swamp, Beach, River
+**Spino** - Swamp, Beach, River
 
-Tarbo - Badlands, Desert, Savanna
+**Tarbo** - Badlands, Desert, Savanna
 
-Troodon - Badlands, Plains, Swamp, Taiga, Windswept Hills, Beach, Forests, Desert, Savanna, Jungle
+**Troodon** - Badlands, Plains, Swamp, Taiga, Windswept Hills, Beach, Forests, Desert, Savanna, Jungle
 
-Utah - Plains, Taiga, Desert, Savanna
+**Utah** - Plains, Taiga, Desert, Savanna
 
-Amarga - Taiga, Windswept Hills, Flower & Birch Forest, Savanna, Jungle
+**Amarga** - Taiga, Windswept Hills, Flower & Birch Forest, Savanna, Jungle
 
-Ampelo - Flower & Birch Forest, Forest, Savanna, Plains
+**Ampelo** - Flower & Birch Forest, Forest, Savanna, Plains
 
-Anky - Plains, Taiga, Beach
+**Anky** - Plains, Taiga, Beach
 
-Ava - Badlands, Plains, Swamp, Beach, Forests, Jungle
+**Ava** - Badlands, Plains, Swamp, Beach, Forests, Jungle
 
-Cropsnail - Plains, Swamp, Forest, Jungle
+**Cropsnail** - Plains, Swamp, Forest, Jungle
 
-Deinoch - Swamp, Beach, River
+**Deinoch** - Swamp, Beach, River
 
-Galli - Badlands, Plains, Taiga, Windswept Hills, Desert, Savanna
+**Galli** - Badlands, Plains, Taiga, Windswept Hills, Desert, Savanna
 
-Grypo - Taiga, Swamp, Snowy Plains
+**Grypo** - Taiga, Swamp, Snowy Plains
 
-Para - Plains, Swamp, Beach Savanna
+**Para** - Plains, Swamp, Beach Savanna
 
-Sauro - Plains, Taiga, Windswept Hills, Savanna
+**Sauro** - Plains, Taiga, Windswept Hills, Savanna
 
-Shant - Plains, Swamp, Beach, Flower & Birch Forest
+**Shant** - Plains, Swamp, Beach, Flower & Birch Forest
 
-Stego - Plains, Flower & Birch Forest, Savanna, Jungle
+**Stego** - Plains, Flower & Birch Forest, Savanna, Jungle
 
-Theri - Badlands, Plains, Flower & Birch Forest, Savanna, Jungle
+**Theri** - Badlands, Plains, Flower & Birch Forest, Savanna, Jungle
 
 # Cars
 Cars can spawn in any biome apart from Oceans.
