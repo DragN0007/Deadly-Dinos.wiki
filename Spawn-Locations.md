@@ -10,6 +10,8 @@
 
 **Archae** - Taiga, Forests, Jungle
 
+**Australo** - Taiga, Snowy Plains
+
 **Austro** - Taiga, Windswept Hills, Forests
 
 **Carchar** - Badlands, Windswept Hills, Desert
@@ -17,6 +19,8 @@
 **Carno** - Badlands, Plains, Desert, Savanna
 
 **Cerato** - Badlands, Plains, Swamp, Savanna, Jungle
+
+**Cryo** - Taiga, Snowy Plains
 
 **Compy** - Badlands, Plains, Taiga, Windswept Hills, Beach, Forests, Desert, Savanna, Jungle
 
@@ -40,6 +44,8 @@
 
 **Utah** - Plains, Taiga, Desert, Savanna
 
+**Yuty** - Taiga, Snowy Plains
+
 **Amarga** - Taiga, Windswept Hills, Flower & Birch Forest, Savanna, Jungle
 
 **Ampelo** - Flower & Birch Forest, Forest, Savanna, Plains
@@ -55,6 +61,8 @@
 **Galli** - Badlands, Plains, Taiga, Windswept Hills, Desert, Savanna
 
 **Grypo** - Taiga, Swamp, Snowy Plains
+
+**Pachyrhino** - Taiga, Snowy Plains, Plains
 
 **Para** - Plains, Swamp, Beach Savanna
 
