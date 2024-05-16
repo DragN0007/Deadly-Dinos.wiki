@@ -38,10 +38,16 @@ Added Allosaurus, which is tamable & rideable. Allosaurus is hostile towards the
 
 <>
 
+**Update-1.8:**
+
+Added Yutyrannus, which is tamable & rideable. Yutyrannus is hostile towards the player, but can be tamed with meat. Can also freely walk over powdered snow without falling in!
+
+<>
+
 
 # **Default Rideable Dino Controls**
 
-(Cerato, Ava, Allo)
+(Cerato, Ava, Allo, Yuty)
 
 Shift + Right-Click - Sit
 
