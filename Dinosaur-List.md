@@ -7,6 +7,8 @@ Allosaurus ([Tamable & Rideable](https://github.com/DragN0007/Deadly-Dinos/wiki/
 
 Andalgalornis ([Tamable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-Dinos-%E2%80%90-Information))
 
+Australovenator
+
 Austroraptor 
 
 Carcharodontosaurus
@@ -14,6 +16,8 @@ Carcharodontosaurus
 Carnotaurus 
 
 Ceratosaurus ([Tamable & Rideable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-Dinos-%E2%80%90-Information))
+
+Cryolophosaurus
 
 Compsognathus 
 
@@ -34,6 +38,8 @@ Troodon
 Tyrannosaurus Rex
 
 Utahraptor 
+
+Yutyrannus ([Tamable & Rideable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-Dinos-%E2%80%90-Information))
 
 Therizinosaurus
 
