@@ -2,7 +2,7 @@
 
 Archaeopteryx, Mahakala, and Avaceratops are all tamable dinosaurs and are mostly friendly to the player. 
 
-You can tame Archaeopteryx and Mahakala with raw meats, and you can tame Avaceratops with beetroots, wheat, carrots, or potatoes.
+You can tame Archaeopteryx and Mahakala with raw meats, and you can tame Avaceratops with beetroots, carrots, or potatoes.
 
 You can breed tamable dinos with the same foods.
 
