@@ -44,6 +44,10 @@ Added Yutyrannus, which is tamable & rideable. Yutyrannus is hostile towards the
 
 <>
 
+**Update-1.9**
+
+Made Parasaurolophus chest-able and rideable.
+
 
 # **Default Rideable Dino Controls**
 
@@ -58,7 +62,7 @@ Shift + Left-Click - Remove saddle
 
 # **Rideable & Chest-able Controls**
 
-(Grypo, Amarga, Ampelo)
+(Grypo, Amarga, Ampelo, Para)
 
 Shift + Right-Click - Open inventory (if chest is equipped)
 
