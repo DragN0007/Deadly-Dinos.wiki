@@ -56,7 +56,7 @@ Made Yutyrannus chest-able.
 
 Added Iguanodon, which is chest-able and rideable. Iguanodonis neutral towards the player, and can be tamed with vegetables. 
 
-Added Ichthyovenator, which is tamable & chest-able. Ichthyovenator is hostile towards the player, but can be tamed with Turtle Eggs. Ichthy is NOT ridable, but uses the same controls as chest-able & ridable dinos.
+Added Ichthyovenator, which is tamable & chest-able. Ichthyovenator is hostile towards the player, but can be tamed with Turtle Eggs.
 
 Added Atrociraptor, which is tamable. Atrociraptor is hostile towards the player, but can be tamed with meat.
 
@@ -74,10 +74,18 @@ Shift + Left-Click - Remove saddle
 
 # **Rideable & Chest-able Controls**
 
-(Grypo, Amarga, Ampelo, Para, Yuty, Igua, Ichthy)
+(Grypo, Amarga, Ampelo, Para, Yuty, Igua)
 
 Shift + Right-Click - Open inventory (if chest is equipped)
 
 Right-Click - Ride (if saddle is equipped)
 
 Shift + Left-Click - Sit
+
+# **Chest-Able Only Controls**
+
+(Ichthy)
+
+Right-Click - Sit
+
+Shift-Right Click - Open inventory (if chest is equipped)
