@@ -52,11 +52,11 @@ Made Parasaurolophus chest-able and rideable.
 
 **Update-2.0**
 
-Made Yutyrannus chestable.
+Made Yutyrannus chest-able.
 
 Added Iguanodon, which is chest-able and rideable. Iguanodonis neutral towards the player, and can be tamed with vegetables. 
 
-Added Ichthyovenator, which is tamable & chestable. Ichthyovenator is hostile towards the player, but can be tamed with Turtle Eggs.
+Added Ichthyovenator, which is tamable & chest-able. Ichthyovenator is hostile towards the player, but can be tamed with Turtle Eggs. Ichthy is NOT ridable, but uses the same controls as chest-able & ridable dinos.
 
 Added Atrociraptor, which is tamable. Atrociraptor is hostile towards the player, but can be tamed with meat.
 
