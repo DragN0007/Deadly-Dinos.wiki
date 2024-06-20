@@ -7,6 +7,8 @@ Allosaurus ([Tamable & Rideable](https://github.com/DragN0007/Deadly-Dinos/wiki/
 
 Andalgalornis ([Tamable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-Dinos-%E2%80%90-Information))
 
+Atrociraptor ([Tamable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-Dinos-%E2%80%90-Information))
+
 Australovenator
 
 Austroraptor 
@@ -26,6 +28,8 @@ Deinonychus
 Dilophosaurus
 
 Giganotosaurus 
+
+Ichthyovenator ([Tamable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-Dinos-%E2%80%90-Information))
 
 Majungasaurus 
 
@@ -53,7 +57,11 @@ Ampelosaurus ([Tamable & Rideable](https://github.com/DragN0007/Deadly-Dinos/wik
 
 Ankylosaurus
 
+Edmontosaurus
+
 Gryposaurus ([Tamable & Rideable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-Dinos-%E2%80%90-Information))
+
+Iguanodon ([Tamable & Rideable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-Dinos-%E2%80%90-Information))
 
 Pachyrhinosaurus
 
