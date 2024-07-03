@@ -7,5 +7,7 @@ While we won’t have every recipe listed here, we suggest using JEI (Just Enoug
 Available on Curseforge:
 https://www.curseforge.com/minecraft/mc-mods/dragns-deadly-dinos
 
+Want to play DDD with others, but don’t have a server to play on? Come join us on the Official DragN’s Mods Minecraft Server!
+https://discord.gg/vPTNMXESKK
 
 ![IMG_7499](https://github.com/DragN0007/Deadly-Dinos/assets/115123493/20d6a2e0-89ac-4b1e-9b5f-727b0310d9df)
