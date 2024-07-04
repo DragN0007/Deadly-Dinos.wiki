@@ -3,7 +3,7 @@ This page is for DDD updates _2.1 and up._
 
 As of update 2.1, the tame food system has been completely overhauled. 
 
-See the full list of non-tamable/ tamable dinos in the Dinosaur List.
+See the full list of non-tamable/ tamable dinos in the Dinosaur List. If you need to find controls, find them here: https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable,-Ridable,-and-Chest%E2%80%90Able-Dino-Controls
 
 # Adult Carnivore Food Items
 These dinos can be tamed as wild adults.
@@ -39,32 +39,3 @@ Amargasaurus, Ampelosaurus, Gryposaurus, Parasaurolophus, and Iguanodon can eat:
 • Golden Carrots
 • Tiger Nuts
 • Yew Plums
-
-# **Default Rideable Dino Controls**
-
-(Cerato, Ava, Allo)
-
-Shift + Right-Click - Sit
-
-Right-Click - Ride (if saddle is equipped)
-
-Shift + Left-Click - Remove saddle
-
-
-# **Rideable & Chest-able Controls**
-
-(Grypo, Amarga, Ampelo, Para, Yuty, Igua)
-
-Shift + Right-Click - Open inventory (if chest is equipped)
-
-Right-Click - Ride (if saddle is equipped)
-
-Shift + Left-Click - Sit
-
-# **Chest-Able Only Controls**
-
-(Ichthy)
-
-Right-Click - Sit
-
-Shift-Right Click - Open inventory (if chest is equipped)
