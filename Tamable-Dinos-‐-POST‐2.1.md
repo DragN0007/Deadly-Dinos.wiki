@@ -25,6 +25,11 @@ Ichthyovenator:
 • Turtle Eggs (Taming)
 • Fish (Healing Only)
 
+# Adult Herbivore Food Items
+
+Avaceratops:
+• Same as baby herbivores. (Found below).
+
 # Baby Herbivore Food Items
 Herbivores will only take certain foods, now, rather than just any vegetables.
 
@@ -34,9 +39,6 @@ Amargasaurus, Ampelosaurus, Gryposaurus, Parasaurolophus, and Iguanodon can eat:
 • Golden Carrots
 • Tiger Nuts
 • Yew Plums
-
-Avaceratops:
-• These, plus Carrots, Beetroots, and Potatoes.
 
 # **Default Rideable Dino Controls**
 
