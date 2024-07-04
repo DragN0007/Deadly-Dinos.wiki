@@ -1,4 +1,5 @@
 # Tamable Dinos - Information
+This information ONLY applies to updates _before_ DDD-2.1.
 
 Archaeopteryx, Mahakala, and Avaceratops are all tamable dinosaurs and are mostly friendly to the player. 
 
