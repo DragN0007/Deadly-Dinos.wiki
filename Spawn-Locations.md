@@ -30,6 +30,8 @@
 
 **Giga** - Badlands, Taiga, Windswept Hills
 
+**Ichthy** - Swamp, Beach, River
+
 **Mahakala** - Taiga, Beach, Forests
 
 **Majunga** - Desert, Badlands, Jungle, Savanna
