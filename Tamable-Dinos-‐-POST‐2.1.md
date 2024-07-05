@@ -17,26 +17,36 @@ Archaeopteryx, Atrociraptor, Mahakala:
 Most larger carnivores will take _only_ raw dino meat. Some carnivore dinos require other tame foods, though. 
 
 Ceratosaurus, Yutyrannus, Allosaurus: 
+
 • Raw Dino Meat
 
 Andalgalornis: 
+
 • Eggs
 
 Ichthyovenator:
+
 • Turtle Eggs (Taming)
+
 • Fish (Healing Only)
 
 # Adult Herbivore Food Items
 
 Avaceratops:
+
 • Same as baby herbivores. (Found below).
 
 # Baby Herbivore Food Items
 Herbivores will only take certain foods, now, rather than just any vegetables.
 
 Amargasaurus, Ampelosaurus, Gryposaurus, Parasaurolophus, and Iguanodon can eat:
+
 • Apples
+
 • Golden Apples
+
 • Golden Carrots
+
 • Tiger Nuts
+
 • Yew Plums
