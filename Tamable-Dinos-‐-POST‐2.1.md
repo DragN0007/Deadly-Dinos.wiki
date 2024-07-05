@@ -1,7 +1,7 @@
 # Tamable Dinos - Information
 This page is for DDD updates _2.1 and up._
 
-As of update 2.1, the tame food system has been completely overhauled. 
+As of update 2.1, the tame food system has been completely overhauled. Some dinos can now _only_ be tamed as **babies**.
 
 See the full list of non-tamable/ tamable dinos in the Dinosaur List. **If you need to find controls, find them here:** [Tamable, Ridable, & Chest-Able Dino Controls](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable,-Ridable,-and-Chest%E2%80%90Able-Dino-Controls)
 
