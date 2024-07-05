@@ -9,6 +9,7 @@ See the full list of non-tamable/ tamable dinos in the Dinosaur List. **If you n
 These dinos can be tamed as wild adults.
 
 Archaeopteryx, Atrociraptor, Mahakala: 
+
 • Any Raw Meat
 
 # Baby Carnivore Food Items
