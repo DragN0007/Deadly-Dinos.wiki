@@ -47,6 +47,6 @@ Herbivores will only take certain foods, now, rather than just any vegetables.
 
 • Golden Carrots
 
-• Tiger Nuts
+• [Tiger Nuts](https://github.com/DragN0007/Deadly-Dinos/wiki/Prehistoric-Flora)
 
-• Yew Plums
+• [Yew Plums](https://github.com/DragN0007/Deadly-Dinos/wiki/Prehistoric-Flora)
