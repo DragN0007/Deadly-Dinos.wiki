@@ -34,7 +34,7 @@ Most larger carnivores will take _only_ raw dino meat. Some carnivore dinos requ
 
 **Avaceratops:**
 
-• Same as baby herbivores. (Found below).
+• Potatoes, Beetroots, Carrots
 
 # Baby Herbivore Food Items
 Herbivores will only take certain foods, now, rather than just any vegetables.
