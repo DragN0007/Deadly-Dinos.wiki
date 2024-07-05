@@ -8,7 +8,7 @@ See the full list of non-tamable/ tamable dinos in the Dinosaur List. **If you n
 # Adult Carnivore Food Items
 These dinos can be tamed as wild adults.
 
-Archaeopteryx, Atrociraptor, Mahakala: 
+**Archaeopteryx, Atrociraptor, Mahakala:**
 
 • Any Raw Meat
 
@@ -16,15 +16,15 @@ Archaeopteryx, Atrociraptor, Mahakala:
 
 Most larger carnivores will take _only_ raw dino meat. Some carnivore dinos require other tame foods, though. 
 
-Ceratosaurus, Yutyrannus, Allosaurus: 
+**Ceratosaurus, Yutyrannus, Allosaurus:**
 
 • Raw Dino Meat
 
-Andalgalornis: 
+**Andalgalornis:**
 
 • Eggs
 
-Ichthyovenator:
+**Ichthyovenator:**
 
 • Turtle Eggs (Taming)
 
@@ -32,14 +32,14 @@ Ichthyovenator:
 
 # Adult Herbivore Food Items
 
-Avaceratops:
+**Avaceratops:**
 
 • Same as baby herbivores. (Found below).
 
 # Baby Herbivore Food Items
 Herbivores will only take certain foods, now, rather than just any vegetables.
 
-Amargasaurus, Ampelosaurus, Gryposaurus, Parasaurolophus, and Iguanodon can eat:
+**Amargasaurus, Ampelosaurus, Gryposaurus, Parasaurolophus, and Iguanodon can eat:**
 
 • Apples
 
