@@ -41,7 +41,7 @@ Most larger carnivores will take _only_ raw dino meat. Some carnivore dinos requ
 # Baby Herbivore Food Items
 Herbivores will only take certain foods, now, rather than just any vegetables.
 
-**Amargasaurus, Ampelosaurus, Gryposaurus, Parasaurolophus,  Iguanodon:**
+**Amargasaurus, Ampelosaurus, Gryposaurus, Parasaurolophus, Iguanodon, Triceratops:**
 
 • Apples
 
