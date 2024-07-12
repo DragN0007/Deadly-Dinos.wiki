@@ -29,3 +29,9 @@ Right-Click - Sit
 
 Shift-Right Click - Open inventory (if chest is equipped)
 
+# **Special Dino Ability Controls**
+
+(Triceratops)
+
+Space - Toggle Ability
+
