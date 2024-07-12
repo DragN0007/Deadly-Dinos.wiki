@@ -27,11 +27,15 @@ Deinonychus
 
 Dilophosaurus
 
+Eocarcharia
+
 Giganotosaurus 
 
 Ichthyovenator ([Tamable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-Dinos-%E2%80%90-POST%E2%80%902.1))
 
 Majungasaurus 
+
+Megaraptor
 
 Spinosaurus 
 
@@ -72,6 +76,8 @@ Sauroposeidon
 Shantungosaurus
 
 Stegosaurus
+
+Triceratops ([Tamable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-Dinos-%E2%80%90-POST%E2%80%902.1))
 
 Archaeopteryx ([Tamable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-Dinos-%E2%80%90-POST%E2%80%902.1))
 
