@@ -28,6 +28,8 @@
 
 **Dilo** - Jungle, Savanna, Forest
 
+**Eocarchar** - Jungle, Savanna, Forest, Windswept Hills
+
 **Giga** - Badlands, Taiga, Windswept Hills
 
 **Ichthy** - Swamp, Beach, River
@@ -35,6 +37,8 @@
 **Mahakala** - Taiga, Beach, Forests
 
 **Majunga** - Desert, Badlands, Jungle, Savanna
+
+**Megarap** - Dark Forest, Badlands, Mushroom, Jungle, Birch Forest
 
 **Rex** - Swamp, Taiga
 
@@ -75,6 +79,8 @@
 **Stego** - Plains, Flower & Birch Forest, Savanna, Jungle
 
 **Theri** - Badlands, Plains, Flower & Birch Forest, Savanna, Jungle
+
+**Trike** - Plains, Savanna, Jungle, Taiga
 
 # Cars
 Cars can spawn in any biome apart from Oceans.
