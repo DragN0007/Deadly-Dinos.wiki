@@ -32,7 +32,7 @@ Most larger carnivores will take _only_ raw dino meat. Some carnivore dinos requ
 
 • Fish (Healing Only)
 
-**Baryonyx:**
+**Baryonyx, Basilosaurus:**
 
 • Large Fish Meat (Taming)
 
