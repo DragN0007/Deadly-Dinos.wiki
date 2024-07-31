@@ -26,7 +26,7 @@ Most larger carnivores will take _only_ raw dino meat. Some carnivore dinos requ
 
 • Eggs
 
-**Ichthyovenator:**
+**Ichthyovenator, Baryonyx:**
 
 • Turtle Eggs (Taming)
 
