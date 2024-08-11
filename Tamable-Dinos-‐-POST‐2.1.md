@@ -18,7 +18,7 @@ These dinos can be tamed as wild adults.
 
 Most larger carnivores will take _only_ raw dino meat. Some carnivore dinos require other tame foods, though. 
 
-**Ceratosaurus, Yutyrannus, Allosaurus:**
+**Ceratosaurus, Yutyrannus, Allosaurus, Eocarcharia:**
 
 • Raw Dino Meat
 
