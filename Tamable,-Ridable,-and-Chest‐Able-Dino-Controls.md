@@ -3,7 +3,7 @@ All dino types have slightly different controls.
 
 # **Default Rideable Dino Controls**
 
-(Cerato, Ava, Allo)
+(Cerato, Ava, Allo, Bary)
 
 Shift + Right-Click - Sit
 
@@ -43,4 +43,5 @@ Space - Toggle Ability
 (Baryonyx, Basilosaurus)
 
 Space - Swim Up
+
 CTRL - Swim Down 
