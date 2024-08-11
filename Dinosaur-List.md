@@ -13,6 +13,8 @@ Australovenator
 
 Austroraptor 
 
+Baryonyx ([Tamable & Rideable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-Dinos-%E2%80%90-POST%E2%80%902.1))
+
 Carcharodontosaurus
 
 Carnotaurus 
@@ -27,7 +29,7 @@ Deinonychus
 
 Dilophosaurus
 
-Eocarcharia
+Eocarcharia ([Tamable & Rideable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-Dinos-%E2%80%90-POST%E2%80%902.1))
 
 Giganotosaurus 
 
@@ -53,19 +55,29 @@ Therizinosaurus
 
 Deinocherius
 
+Mosasaurus
+
+Helicoprion
+
+Megalodon
+
+Dunkleosteus
+
 
 # Neutral (Attacks When Provoked)
 Amargasaurus ([Tamable & Rideable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-Dinos-%E2%80%90-POST%E2%80%902.1))
 
 Ampelosaurus ([Tamable & Rideable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-Dinos-%E2%80%90-POST%E2%80%902.1))
 
-Ankylosaurus
+Ankylosaurus ([Tamable & Rideable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-Dinos-%E2%80%90-POST%E2%80%902.1))
 
 Edmontosaurus
 
 Gryposaurus ([Tamable & Rideable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-Dinos-%E2%80%90-POST%E2%80%902.1))
 
 Iguanodon ([Tamable & Rideable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-Dinos-%E2%80%90-POST%E2%80%902.1))
+
+Pachycephalosaurus ([Tamable & Rideable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-Dinos-%E2%80%90-POST%E2%80%902.1))
 
 Pachyrhinosaurus
 
@@ -83,8 +95,24 @@ Archaeopteryx ([Tamable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-
 
 Mahakala ([Tamable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-Dinos-%E2%80%90-POST%E2%80%902.1))
 
+Alligator Gar
+
+Leedsichthys
+
+Stethacanthus
+
+Basilosaurus ([Tamable & Rideable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-Dinos-%E2%80%90-POST%E2%80%902.1))
+
+Livyatan
+
 
 # Passive (Will Not Attack)
 Gallimimus
 
 Avaceratops ([Tamable & Rideable](https://github.com/DragN0007/Deadly-Dinos/wiki/Tamable-Dinos-%E2%80%90-Information))
+
+Arganodus
+
+Hyneria
+
+Ichthyosaurus
