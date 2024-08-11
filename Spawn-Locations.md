@@ -14,6 +14,8 @@
 
 **Austro** - Taiga, Windswept Hills, Forests
 
+**Baryonyx** - Swamp, Beach, River
+
 **Carchar** - Badlands, Windswept Hills, Desert
 
 **Carno** - Badlands, Plains, Desert, Savanna
@@ -68,6 +70,8 @@
 
 **Grypo** - Taiga, Swamp, Snowy Plains
 
+**Pachycephalosaurus** - Plains, Savanna, Jungle, Wooded Badlands, Windswept Hills
+
 **Pachyrhino** - Taiga, Snowy Plains, Plains
 
 **Para** - Plains, Swamp, Beach Savanna
@@ -81,6 +85,31 @@
 **Theri** - Badlands, Plains, Flower & Birch Forest, Savanna, Jungle
 
 **Trike** - Plains, Savanna, Jungle, Taiga
+
+**Mosasaurus** - Deep Cold, Lukewarm, Oceans
+
+**Helicoprion** - Warm, Cold, Lukewarm Oceans
+
+**Alligator Gar** - River, Swamp, Lush Caves
+
+**Dunkleosteus** - All Oceans
+
+**Ichthyosaurus** - Warm, Lukewarm, Cold Oceans, Beach
+
+**Leedsichthys** - Deep Cold, Lukewarm, Frozen Oceans
+
+**Megalodon** - All Oceans
+
+**Stethacanthus** - Lukewarm, Warm Oceans
+
+**Hyneria** - River, Swamp, Lush Caves
+
+**Basilosaurus** - Deep Cold, Frozen Oceans
+
+**Livyatan** - Deep Cold, Lukewarm, Frozen Oceans
+
+**Arganodus** - River, Swamp, Lush Caves
+
 
 # Cars
 Cars can spawn in any biome apart from Oceans.
