@@ -1,8 +1,7 @@
 
 ![image](https://github.com/user-attachments/assets/dc3620af-1f4f-432e-8cf9-5f398d55cdf2)
 
-
-## Welcome to the DragN’s Deadly Dinos Wiki!
+Welcome to the DragN’s Deadly Dinos Wiki!
 
 Here, you’ll find some general information on DDD.
 
