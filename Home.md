@@ -7,6 +7,8 @@ Here, you’ll find some general information on DDD.
 
 While we won’t have every recipe listed here, we suggest using JEI (Just Enough Items) in-game to find crafting recipes. There’s a ton of them!
 
+This wiki is not accurate for the 1.16.5 ports of DDD, as it’s extremely outdated. Here be dragons!
+
 Available on Curseforge:
 https://www.curseforge.com/minecraft/mc-mods/dragns-deadly-dinos
 
