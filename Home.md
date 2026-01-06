@@ -1,7 +1,9 @@
 
 ![image](https://github.com/user-attachments/assets/dc3620af-1f4f-432e-8cf9-5f398d55cdf2)
 
-Welcome to the DragN’s Deadly Dinos Wiki!
+Welcome to the **DragN’s Deadly Dinos (Classic)** Wiki!
+
+This wiki is **_not_ for Deadly Dinos: Reconstructed** (the 1.20.1+ edition of DDD). DDD:R players should use the ingame ‘PRJCT-3K Apocalypse Guide’ as it is more accurate to their version.
 
 Here, you’ll find some general information on DDD.
 
